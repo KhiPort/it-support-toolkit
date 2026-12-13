@@ -1,0 +1,16 @@
+id,subject,body
+1001,Forgot my password and now locked out,I tried logging in three times and now my account is locked out.
+1002,Printer on 2nd floor not working,The shared printer won't print anything since this morning.
+1003,Need access to the Finance shared drive,New hire on the accounting team needs permissions to the Finance folder.
+1004,Internet is down for the whole team,Nobody in the sales area can connect to the network, total outage.
+1005,Outlook keeps crashing when I open it,Every time I launch Outlook it shows an error and closes.
+1006,Laptop won't turn on,Pressed the power button, screen stays black, no lights.
+1007,Please install Zoom on my new laptop,I need the Zoom application for client calls today.
+1008,VPN won't connect from home,Getting a timeout when I try to connect to the VPN.
+1009,MFA authenticator not sending codes,My 2fa app stopped giving me codes so I can't log in.
+1010,Suspicious phishing email received,I think I clicked a link in a phishing email, worried about security.
+1011,Monitor flickering,Second monitor flickers every few seconds, very distracting.
+1012,Request new keyboard,My keyboard has a few sticky keys, would like a replacement.
+1013,Offboard departing employee,Please disable account and revoke access for employee leaving Friday.
+1014,Excel file is read only,Cannot save changes to the budget spreadsheet in Excel.
+1015,Coffee machine broken,The break room coffee machine stopped working.

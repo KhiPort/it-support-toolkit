@@ -1,0 +1,11 @@
+username,is_admin,enabled,last_logon
+jsmith,false,true,2026-12-10
+mchen,false,true,2026-11-30
+adamin,true,true,2026-12-12
+svc_backup,false,true,2026-06-01
+rgarcia,false,true,
+tkelly,false,false,2026-03-15
+oldadmin,true,false,2026-01-05
+contractor1,false,true,2026-09-20
+helpdesk,true,true,2026-12-11
+guestuser,false,false,

@@ -1,0 +1,45 @@
+{
+  "_note": "SYNTHETIC sample data for demonstration only. Not from any real machine.",
+  "hosts": [
+    {
+      "hostname": "RECEPTION-PC01",
+      "disk_free_gb": 210,
+      "disk_total_gb": 512,
+      "uptime_hours": 72,
+      "services": { "Dhcp": "running", "Dnscache": "running", "Spooler": "running", "WinDefend": "running" },
+      "critical_services": ["Dnscache", "WinDefend"]
+    },
+    {
+      "hostname": "ACCT-LT14",
+      "disk_free_gb": 48,
+      "disk_total_gb": 512,
+      "uptime_hours": 36,
+      "services": { "Dhcp": "running", "Dnscache": "running", "Spooler": "stopped", "WinDefend": "running" },
+      "critical_services": ["Dnscache", "WinDefend", "Spooler"]
+    },
+    {
+      "hostname": "WAREHOUSE-PC03",
+      "disk_free_gb": 12,
+      "disk_total_gb": 256,
+      "uptime_hours": 960,
+      "services": { "Dnscache": "running", "WinDefend": "stopped" },
+      "critical_services": ["WinDefend"]
+    },
+    {
+      "hostname": "DEV-WS22",
+      "disk_free_gb": 6,
+      "disk_total_gb": 1024,
+      "uptime_hours": 0.5,
+      "services": { "Dnscache": "running", "WinDefend": "running", "sshd": "running" },
+      "critical_services": ["Dnscache", "WinDefend"]
+    },
+    {
+      "hostname": "CONF-ROOM-01",
+      "disk_free_gb": 300,
+      "disk_total_gb": 512,
+      "uptime_hours": 120,
+      "services": { "Dnscache": "running", "WinDefend": "running" },
+      "critical_services": ["Dnscache", "WinDefend"]
+    }
+  ]
+}
